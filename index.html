@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Emergency Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .hotline-card a,
+    .evacuation-item a,
+    .contact-entry a {
+      color: red;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .hotline-card a:hover,
+    .evacuation-item a:hover,
+    .contact-entry a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <p class="banner">Call us if you need help!</p>
+  </header>
+
+  <main class="content">
+    <section class="hotline-row">
+      <div class="hotline-card police shadow">
+        <img src="icons/police.png" alt="Police icon" class="hotline-icon">
+        <h2>Police</h2>
+        <div class="hotline-entry">
+          <p><a href="tel:117">117</a></p>
+          <button class="edit-btn">Edit</button>
+          <button class="delete-btn">Delete</button>
+          <button class="save-btn">Save</button>
+        </div>
+        <div class="hotline-entry">
+          <p><a href="tel:09178475757">0917‑847‑5757</a></p>
+          <button class="edit-btn">Edit</button>
+          <button class="delete-btn">Delete</button>
+          <button class="save-btn">Save</button>
+        </div>
+        <div class="hotline-entry">
+          <p><a href="tel:0287220650">(02) 8722‑0650</a></p>
+          <button class="edit-btn">Edit</button>
+          <button class="delete-btn">Delete</button>
+          <button class="save-btn">Save</button>
+        </div>
+        <button class="add-hotline-btn">➕ Add New Hotline</button>
+      </div>
+
+      <div class="hotline-card ambulance shadow">
+        <img src="icons/ambulance.png" alt="Ambulance icon" class="hotline-icon">
+        <h2>Ambulance</h2>
+        <div class="hotline-entry">
+          <p><a href="tel:911">911</a></p>
+          <button class="edit-btn">Edit</button>
+          <button class="delete-btn">Delete</button>
+          <button class="save-btn">Save</button>
+        </div>
+        <div class="hotline-entry">
+          <p><a href="tel:0289122665">(02) 8912‑2665</a></p>
+          <button class="edit-btn">Edit</button>
+          <button class="delete-btn">Delete</button>
+          <button class="save-btn">Save</button>
+        </div>
+        <div class="hotline-entry">
+          <p><a href="tel:0289111873">(02) 8911‑1873</a></p>
+          <button class="edit-btn">Edit</button>
+          <button class="delete-btn">Delete</button>
+          <button class="save-btn">Save</button>
+        </div>
+        <button class="add-hotline-btn">➕ Add New Hotline</button>
+      </div>
+
+      <div class="hotline-card fire shadow">
+        <img src="icons/flame.png" alt="Fire icon" class="hotline-icon">
+        <h2>Fire</h2>
+        <div class="hotline-entry">
+          <p><a href="tel:0284262534">(02) 8426‑2534</a></p>
+          <button class="edit-btn">Edit</button>
+          <button class="delete-btn">Delete</button>
+          <button class="save-btn">Save</button>
+        </div>
+        <div class="hotline-entry">
+          <p><a href="tel:0284260246">(02) 8426‑0246</a></p>
+          <button class="edit-btn">Edit</button>
+          <button class="delete-btn">Delete</button>
+          <button class="save-btn">Save</button>
+        </div>
+        <div class="hotline-entry">
+          <p><a href="tel:0284260219">(02) 8426‑0219</a></p>
+          <button class="edit-btn">Edit</button>
+          <button class="delete-btn">Delete</button>
+          <button class="save-btn">Save</button>
+        </div>
+        <button class="add-hotline-btn">➕ Add New Hotline</button>
+      </div>
+
+      <div class="hotline-card traffic shadow">
+        <img src="icons/traffic.jpg" alt="Traffic icon" class="hotline-icon">
+        <h2>Traffic</h2>
+        <div class="hotline-entry">
+          <p><a href="tel:136">136</a></p>
+          <button class="edit-btn">Edit</button>
+          <button class="delete-btn">Delete</button>
+          <button class="save-btn">Save</button>
+        </div>
+        <div class="hotline-entry">
+          <p><a href="tel:0288824151">(02) 8882‑4151 to 77</a></p>
+          <button class="edit-btn">Edit</button>
+          <button class="delete-btn">Delete</button>
+          <button class="save-btn">Save</button>
+        </div>
+        <button class="add-hotline-btn">➕ Add New Hotline</button>
+      </div>
+    </section>
+
+    <section class="barangay-box card">
+  <h3>Local Barangay Contact</h3>
+  <div class="barangay-entry">
+    <input type="text" value="Barangay Sta. Mesa" readonly>
+    — <input type="text" value="(02) 8521‑4107" readonly>
+    <button class="edit-btn">Edit</button>
+    <button class="save-btn">Save</button>
+  </div>
+</section>
+
+    <section class="bottom-grid">
+      <div class="card evacuation-card">
+        <h3>Emergency Evacuation</h3>
+        <div class="evacuation-item">
+          <img src="icons/Building.png" alt="Building icon">
+          <input type="text" value="Mandaluyong LGU Evacuation Center" readonly>
+          — <input type="text" value="(02) 8532‑5001" readonly>
+          <button class="edit-btn">Edit</button>
+          <button class="delete-btn">Delete</button>
+          <button class="save-btn">Save</button>
+        </div>
+        <div class="evacuation-item">
+          <img src="icons/Building.png" alt="Building icon">
+          <input type="text" value="Delpan Evacuation Center (Manila)" readonly>
+          — <input type="text" value="(02) 8241‑4165" readonly>
+          <button class="edit-btn">Edit</button>
+          <button class="delete-btn">Delete</button>
+          <button class="save-btn">Save</button>
+        </div>
+        <div class="evacuation-item">
+          <img src="icons/Building.png" alt="Building icon">
+          <input type="text" value="Karangalan Multipurpose Hall (Pasig)" readonly>
+          — <input type="text" value="(02) 8643‑0000" readonly>
+          <button class="edit-btn">Edit</button>
+          <button class="delete-btn">Delete</button>
+          <button class="save-btn">Save</button>
+        </div>
+        <button class="add-evac-btn">➕ Add New Center</button>
+      </div>
+
+      <div class="card contacts-card">
+        <h3>My Emergency Contacts</h3>
+        <div class="contact-entry">
+          <p><a href="https://napolcom.gov.ph/" target="_blank">NAPOLCOM</a></p>
+          <button class="edit-btn">Edit</button>
+          <button class="delete-btn">Delete</button>
+          <button class="save-btn">Save</button>
+        </div>
+        <div class="contact-entry">
+          <p><a href="https://bettergov.ph/" target="_blank">BETTERGOV.PH</a></p>
+          <button class="edit-btn">Edit</button>
+          <button class="delete-btn">Delete</button>
+          <button class="save-btn">Save</button>
+        </div>
+        <button class="add-contact-btn">➕ Add New Contact</button>
+      </div>
+
+      <div class="card">
+        <h3>Report an Incident</h3>
+        <form id="incidentForm">
+          <input type="text" placeholder="Describe Issue?" required>
+          <input type="text" placeholder="Where?" required>
+          <input type="date" required>
+          <input type="time" required>
+          <textarea placeholder="Description"></textarea>
+          <button type="button" id="photoBtn">Take a Photo/Video</button>
+          <button type="submit">Submit Report</button>
+        </form>
+      </div>
+
+      <div class="card">
+        <h3>Local Resource Map</h3>
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7723.123456789!2d121.0437!3d14.5995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397c9e123456789%3A0xabcdef123456789!2sMetro%20Manila!5e0!3m2!1sen!2sph!4v1621234567890!5m2!1sen!2sph"
+            width="100%"
+            height="300"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 SmartServe Management System. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
